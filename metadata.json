@@ -1,0 +1,5 @@
+{
+  "name": "Ethiopian Payroll Calculator",
+  "description": "A professional payroll calculator for the Ethiopian tax system. Easily calculate your net income from your gross salary, or determine the gross salary required to achieve a specific net income. Provides a detailed breakdown of taxes and deductions based on the official tax brackets.",
+  "requestFramePermissions": []
+}
